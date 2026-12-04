@@ -1,0 +1,31 @@
+---
+description: Constitution for the Reservation & Booking Orchestration capstone
+alwaysApply: true
+---
+# Constitution — Reservation & Booking Orchestration
+
+## Stack
+- Python 3.11+, FastAPI, Pydantic v2, pytest. No new runtime dependencies without a spec change.
+- Business logic lives in src/reservation/*. FastAPI handlers stay thin.
+- Inject a clock (src/reservation/clock.py); never call datetime.now() in business logic.
+
+## Spec-driven
+- No code without an approved spec in specs/NNN-*/spec.md. Requirements use MUST / MUST NOT.
+- Every acceptance criterion AC-1..AC-6 has at least one failing test BEFORE its implementation.
+- If a request is not in the spec, stop and propose a change request (specs/NNN-*/changes/CR-###.md).
+- Public signatures follow docs/INTERFACE.md. Never edit checks/.
+
+## Data and privacy
+- Read data only through seed.get_store(). Never read data/pii/ (it is in .cursorignore).
+- No guest names, e-mails, phone numbers or payment refs in logs, prompts, test names or commit messages.
+  Use booking_id and guest_id only.
+
+## Money and state
+- Booking states: PENDING -> CONFIRMED -> CANCELLED, or PENDING -> CANCELLED. No other transitions.
+- Holds expire after pricing_rules.hold_minutes (15). Expired holds never block inventory.
+- confirm() and refund-on-cancel REQUIRE a named human approver (approved_by). Never default it.
+- Every payment call carries an idempotency key derived from booking_id + operation.
+- Every state transition writes an audit entry (booking_id, from, to, at, actor).
+
+## Review
+- Review every Agent diff before accepting. Run `python -m pytest -q` before every commit.

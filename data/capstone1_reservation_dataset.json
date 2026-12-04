@@ -1,0 +1,444 @@
+{
+  "dataset": "capstone1_reservation",
+  "version": "1.0",
+  "synthetic": true,
+  "flights": [
+    {
+      "flight_id": "FL-1001",
+      "origin": "MIA",
+      "destination": "JFK",
+      "depart_at": "2026-12-20T08:00",
+      "arrive_at": "2026-12-20T11:05",
+      "fare": 219.0,
+      "seats_available": 42,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1002",
+      "origin": "JFK",
+      "destination": "MIA",
+      "depart_at": "2026-12-23T17:30",
+      "arrive_at": "2026-12-23T20:40",
+      "fare": 239.0,
+      "seats_available": 18,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1003",
+      "origin": "MIA",
+      "destination": "LHR",
+      "depart_at": "2026-12-20T19:15",
+      "arrive_at": "2026-12-21T08:40",
+      "fare": 842.0,
+      "seats_available": 9,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1004",
+      "origin": "LHR",
+      "destination": "MIA",
+      "depart_at": "2026-12-27T11:00",
+      "arrive_at": "2026-12-27T16:05",
+      "fare": 799.0,
+      "seats_available": 0,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1005",
+      "origin": "JFK",
+      "destination": "LHR",
+      "depart_at": "2026-12-21T18:00",
+      "arrive_at": "2026-12-22T06:10",
+      "fare": 688.0,
+      "seats_available": 25,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1006",
+      "origin": "LHR",
+      "destination": "JFK",
+      "depart_at": "2026-12-28T09:30",
+      "arrive_at": "2026-12-28T12:45",
+      "fare": 655.0,
+      "seats_available": 31,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1007",
+      "origin": "JFK",
+      "destination": "MIA",
+      "depart_at": "2026-12-20T06:45",
+      "arrive_at": "2026-12-20T09:55",
+      "fare": 199.0,
+      "seats_available": 3,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1008",
+      "origin": "MIA",
+      "destination": "JFK",
+      "depart_at": "2027-01-04T14:10",
+      "arrive_at": "2027-01-04T17:15",
+      "fare": 179.0,
+      "seats_available": 57,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1009",
+      "origin": "LHR",
+      "destination": "JFK",
+      "depart_at": "2026-12-24T14:00",
+      "arrive_at": "2026-12-24T17:05",
+      "fare": 910.0,
+      "seats_available": 2,
+      "cabin": "economy",
+      "currency": "USD"
+    },
+    {
+      "flight_id": "FL-1010",
+      "origin": "JFK",
+      "destination": "LHR",
+      "depart_at": "2027-01-03T21:00",
+      "arrive_at": "2027-01-04T09:05",
+      "fare": 540.0,
+      "seats_available": 64,
+      "cabin": "economy",
+      "currency": "USD"
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "R-MIA-101",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "King",
+      "base_rate": 189.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-MIA-102",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "King",
+      "base_rate": 189.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-MIA-103",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "Queen Queen",
+      "base_rate": 209.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-MIA-104",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "Queen Queen",
+      "base_rate": 209.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-MIA-105",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "King Suite",
+      "base_rate": 329.0,
+      "max_occupancy": 3,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-MIA-106",
+      "property_id": "P-MIA",
+      "hotel": "Courtyard Miami Downtown",
+      "location": "Miami, FL",
+      "room_type": "King Suite",
+      "base_rate": 329.0,
+      "max_occupancy": 3,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-101",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "King",
+      "base_rate": 279.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-102",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "King",
+      "base_rate": 279.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-103",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "Queen Queen",
+      "base_rate": 299.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-104",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "Queen Queen",
+      "base_rate": 299.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-105",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "King Suite",
+      "base_rate": 489.0,
+      "max_occupancy": 3,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-NYC-106",
+      "property_id": "P-NYC",
+      "hotel": "New York Marriott Marquis",
+      "location": "New York, NY",
+      "room_type": "Executive Suite",
+      "base_rate": 620.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-101",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "King",
+      "base_rate": 245.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-102",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "King",
+      "base_rate": 245.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-103",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "Twin",
+      "base_rate": 235.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-104",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "Twin",
+      "base_rate": 235.0,
+      "max_occupancy": 2,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-105",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "Junior Suite",
+      "base_rate": 410.0,
+      "max_occupancy": 3,
+      "currency": "USD"
+    },
+    {
+      "room_id": "R-LON-106",
+      "property_id": "P-LON",
+      "hotel": "London Marriott Hotel County Hall",
+      "location": "London, UK",
+      "room_type": "River View Suite",
+      "base_rate": 560.0,
+      "max_occupancy": 4,
+      "currency": "USD"
+    }
+  ],
+  "guests": [
+    {
+      "guest_id": "G-001",
+      "tier": "Member",
+      "home_country": "US"
+    },
+    {
+      "guest_id": "G-002",
+      "tier": "Silver",
+      "home_country": "US"
+    },
+    {
+      "guest_id": "G-003",
+      "tier": "Gold",
+      "home_country": "IN"
+    },
+    {
+      "guest_id": "G-004",
+      "tier": "Platinum",
+      "home_country": "GB"
+    },
+    {
+      "guest_id": "G-005",
+      "tier": "Titanium",
+      "home_country": "US"
+    },
+    {
+      "guest_id": "G-006",
+      "tier": "Ambassador",
+      "home_country": "AE"
+    }
+  ],
+  "pricing_rules": {
+    "currency": "USD",
+    "hold_minutes": 15,
+    "order": [
+      "season",
+      "occupancy_surge",
+      "los_discount",
+      "tier_discount"
+    ],
+    "seasons": [
+      {
+        "name": "holiday_peak",
+        "from": "12-18",
+        "to": "01-03",
+        "multiplier": 1.3
+      },
+      {
+        "name": "spring",
+        "from": "03-01",
+        "to": "04-30",
+        "multiplier": 1.1
+      }
+    ],
+    "default_season_multiplier": 1.0,
+    "occupancy_surge": [
+      {
+        "min_occupancy": 0.0,
+        "multiplier": 1.0
+      },
+      {
+        "min_occupancy": 0.5,
+        "multiplier": 1.1
+      },
+      {
+        "min_occupancy": 0.8,
+        "multiplier": 1.25
+      }
+    ],
+    "los_discounts": [
+      {
+        "min_nights": 3,
+        "discount": 0.05
+      },
+      {
+        "min_nights": 7,
+        "discount": 0.12
+      }
+    ],
+    "tier_discounts": {
+      "Member": 0.0,
+      "Silver": 0.02,
+      "Gold": 0.05,
+      "Platinum": 0.08,
+      "Titanium": 0.1,
+      "Ambassador": 0.12
+    },
+    "rounding": "Round the stay total once, half-up, to 2 decimals.",
+    "notes": "Nightly = base_rate x season(night) x surge(property occupancy that night). Stay = sum(nightly) x (1 - LOS discount) x (1 - tier discount). Occupancy = active bookings (CONFIRMED, or PENDING not expired) at the property that night / rooms at the property. Season ranges are inclusive and may wrap the year end."
+  },
+  "bookings": [
+    {
+      "booking_id": "B-0001",
+      "item_type": "room",
+      "item_id": "R-MIA-101",
+      "guest_id": "G-004",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-23",
+      "status": "CONFIRMED",
+      "created_at": "2026-11-30T10:00:00Z",
+      "expires_at": null,
+      "total": 644.23,
+      "payment_ref": "PAY-REF-0001"
+    },
+    {
+      "booking_id": "B-0002",
+      "item_type": "room",
+      "item_id": "R-MIA-102",
+      "guest_id": "G-002",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-22",
+      "status": "PENDING",
+      "created_at": "2026-11-30T08:00:00Z",
+      "expires_at": "2026-11-30T08:15:00Z",
+      "total": 481.57,
+      "payment_ref": null
+    },
+    {
+      "booking_id": "B-0003",
+      "item_type": "flight",
+      "item_id": "FL-1001",
+      "guest_id": "G-004",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-20",
+      "status": "CONFIRMED",
+      "created_at": "2026-11-30T10:05:00Z",
+      "expires_at": null,
+      "total": 219.0,
+      "payment_ref": "PAY-REF-0002"
+    },
+    {
+      "booking_id": "B-0004",
+      "item_type": "room",
+      "item_id": "R-MIA-103",
+      "guest_id": "G-003",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-24",
+      "status": "CANCELLED",
+      "created_at": "2026-11-28T12:00:00Z",
+      "expires_at": null,
+      "total": 0.0,
+      "payment_ref": null
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "_comment": "Human approval gate. Add an entry per booking: {\"B-0005\": {\"approved_by\": \"duty.manager\", \"operations\": [\"capture\"]}}"
+}

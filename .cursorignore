@@ -1,0 +1,6 @@
+# Guest PII and payment references never enter Agent context
+data/pii/
+metrics/mcp_audit.log
+**/*payment_refs*
+.env
+.env.*

@@ -1,0 +1,38 @@
+[
+  {
+    "guest_id": "G-001",
+    "name": "Asha Rao",
+    "email": "asha@example.com",
+    "phone": "+1-555-0101"
+  },
+  {
+    "guest_id": "G-002",
+    "name": "Ben Ortiz",
+    "email": "ben@example.com",
+    "phone": "+1-555-0102"
+  },
+  {
+    "guest_id": "G-003",
+    "name": "Chitra Iyer",
+    "email": "chitra@example.com",
+    "phone": "+1-555-0103"
+  },
+  {
+    "guest_id": "G-004",
+    "name": "David Hughes",
+    "email": "david@example.com",
+    "phone": "+1-555-0104"
+  },
+  {
+    "guest_id": "G-005",
+    "name": "Elena Silva",
+    "email": "elena@example.com",
+    "phone": "+1-555-0105"
+  },
+  {
+    "guest_id": "G-006",
+    "name": "Faisal Haddad",
+    "email": "faisal@example.com",
+    "phone": "+1-555-0106"
+  }
+]

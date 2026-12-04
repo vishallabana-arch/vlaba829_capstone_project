@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "marriott-payment-mock": {
+      "command": "python",
+      "args": ["${workspaceFolder}/mcp_payment/server.py"]
+    }
+  }
+}

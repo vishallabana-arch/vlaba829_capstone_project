@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeMCPExecution": [
+      { "command": "python hooks/approval_gate.py", "failClosed": true }
+    ]
+  }
+}
